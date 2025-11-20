@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cookie Management</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h2 { color: #333; }
+        .controls { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        button { padding: 10px 15px; margin-right: 10px; margin-bottom: 10px; cursor: pointer; border: none; border-radius: 4px; }
+        .set-btn { background-color: #4CAF50; color: white; }
+        .get-btn { background-color: #008CBA; color: white; }
+        .delete-btn { background-color: #f44336; color: white; }
+        .display-btn { background-color: #555555; color: white; }
+        .output { margin-top: 10px; padding: 10px; background-color: #f9f9f9; border: 1px dashed #ddd; min-height: 20px; }
+        .label { font-weight: bold; display: block; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <h2>Q4. Cookie Management Web Page</h2>
+    <p>Set, Get, Delete, and Display Cookies using JavaScript.</p>
+
+    <div class="controls">
+        <span class="label">1. Set Cookies:</span>
+        <button class="set-btn" onclick="setCookie('cookie1', 'Value for Cookie 1', 7)">Set Cookie1</button>
+        <button class="set-btn" onclick="setCookie('cookie2', 'Value for Cookie 2', 7)">Set Cookie2</button>
+        <p><em>(Cookies will expire in 7 days)</em></p>
+    </div>
+
+    <div class="controls">
+        <span class="label">2. Get Cookies:</span>
+        <button class="get-btn" onclick="displayCookieValue('cookie1', 'output1')">Get Cookie1</button>
+        <button class="get-btn" onclick="displayCookieValue('cookie2', 'output2')">Get Cookie2</button>
+
+        <span class="label">Cookie 1 Value:</span>
+        <div class="output" id="output1"></div>
+
+        <span class="label">Cookie 2 Value:</span>
+        <div class="output" id="output2"></div>
+    </div>
+
+    <div class="controls">
+        <span class="label">3. Delete Cookies:</span>
+        <button class="delete-btn" onclick="deleteCookie('cookie1')">Delete Cookie1</button>
+        <button class="delete-btn" onclick="deleteCookie('cookie2')">Delete Cookie2</button>
+    </div>
+
+    <div class="controls">
+        <span class="label">4. Display All Stored Cookies:</span>
+        <button class="display-btn" onclick="displayAllCookies()">Display All Cookies</button>
+        <div class="output" id="outputAll"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
